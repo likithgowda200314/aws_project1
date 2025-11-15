@@ -38,4 +38,4 @@ CloudWatch Schedule → Lambda Function → EC2 API → Delete Stale Snapshots
 }
 
 ## Author
-Rakesh Gowda P
+LIKITH GOWDA M
